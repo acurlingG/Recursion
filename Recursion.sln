@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recursion", "Recursion\Recursion.csproj", "{5C5083D1-F79C-4C02-B862-B47F226CA875}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recursion Indirecta", "Recursion Indirecta\Recursion Indirecta.csproj", "{EBDD695B-FB1C-4982-A111-4BC29D1E0CBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hashtable", "hastable\hashtable.csproj", "{E683DC81-9120-4C00-A256-CCD66A1C1402}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C5083D1-F79C-4C02-B862-B47F226CA875}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C5083D1-F79C-4C02-B862-B47F226CA875}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C5083D1-F79C-4C02-B862-B47F226CA875}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C5083D1-F79C-4C02-B862-B47F226CA875}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBDD695B-FB1C-4982-A111-4BC29D1E0CBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBDD695B-FB1C-4982-A111-4BC29D1E0CBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBDD695B-FB1C-4982-A111-4BC29D1E0CBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBDD695B-FB1C-4982-A111-4BC29D1E0CBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E683DC81-9120-4C00-A256-CCD66A1C1402}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E683DC81-9120-4C00-A256-CCD66A1C1402}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E683DC81-9120-4C00-A256-CCD66A1C1402}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E683DC81-9120-4C00-A256-CCD66A1C1402}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0442582C-1E5A-4071-B894-E24D96C84D0A}
+	EndGlobalSection
+EndGlobal
